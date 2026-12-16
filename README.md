@@ -1,8 +1,8 @@
-# Anderson Consulting Website
+# M. Dilfan Arginawa — Konsultan Pajak
 
-Website bisnis jasa/konsultan satu halaman dengan gaya modern biru profesional.
+Website satu halaman untuk layanan konsultan pajak atas nama M. Dilfan Arginawa, dengan gaya modern biru profesional.
 
-Dibuat sebagai tes hosting menggunakan GitHub Pages.
+Di-hosting menggunakan GitHub Pages dari repository ini.
 
 ## Struktur
 
@@ -10,4 +10,4 @@ Dibuat sebagai tes hosting menggunakan GitHub Pages.
 
 ## Catatan
 
-Ganti alamat email contoh pada bagian kontak di `index.html` dengan alamat kontak bisnis yang sebenarnya sebelum digunakan secara publik.
+Ganti alamat email contoh pada bagian kontak di `index.html` dengan alamat kontak yang sebenarnya sebelum digunakan secara publik.
